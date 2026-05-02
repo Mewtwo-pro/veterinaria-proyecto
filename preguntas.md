@@ -1,4 +1,4 @@
----
+
 
 # 🧪 1. Sistema de veterinaria
 
@@ -21,7 +21,7 @@ Ejemplo:
 
 👉 Porque el sistema maneja citas, pacientes y servicios constantemente ([CliniVet][2])
 
----
+
 
 ### ❓ ¿Con qué frecuencia ocurren las actividades?
 
